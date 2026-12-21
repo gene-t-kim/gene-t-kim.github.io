@@ -473,6 +473,10 @@ li { margin-bottom: 0.4rem; }
   border-radius: 4px;
 }
 
+.photo img + img {
+  margin-top: 0.75rem;
+}
+
 .photo figcaption {
   font-family: var(--font-ui);
   font-size: 0.8125rem;
